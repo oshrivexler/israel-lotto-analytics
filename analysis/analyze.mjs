@@ -417,6 +417,7 @@ function build() {
   const systematic = {
     s7: { numbers: ensembleRank.slice(0, 7).slice().sort((a, b) => a - b), lines: 7, cost: Math.round(7 * 5.8) },
     s8: { numbers: ensembleRank.slice(0, 8).slice().sort((a, b) => a - b), lines: 28, cost: Math.round(28 * 5.8) },
+    pool: ensembleRank.slice(0, 12), // 12 המספרים המובילים — למערכת גלגול בהיקף משתנה
   };
 
   // ---------- הרכבת הפלט ----------

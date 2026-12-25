@@ -10,7 +10,7 @@ import PredictionsHero from './components/PredictionsHero.jsx';
 import ModelsLegend from './components/ModelsLegend.jsx';
 import ModelPerformance from './components/ModelPerformance.jsx';
 import StrongPairs from './components/StrongPairs.jsx';
-import SystematicLotto from './components/SystematicLotto.jsx';
+import WheelSystem from './components/WheelSystem.jsx';
 import HotColdChart from './components/HotColdChart.jsx';
 import SumDistribution from './components/SumDistribution.jsx';
 import OverduePanel from './components/OverduePanel.jsx';
@@ -52,7 +52,7 @@ export default function App() {
         {/* ========== מעניין: צמדים חזקים + לוטו שיטתי ========== */}
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
           <div id="pairs"><StrongPairs coOccurrence={coOccurrence} /></div>
-          <div id="systematic"><SystematicLotto systematic={systematic} /></div>
+          <div id="systematic"><WheelSystem systematic={systematic} /></div>
         </div>
 
         {/* משפט-על כן (קומפקטי) */}

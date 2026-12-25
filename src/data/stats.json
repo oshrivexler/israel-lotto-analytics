@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T21:22:54.485Z",
+    "generatedAt": "2026-12-25T21:31:42.039Z",
     "source": "lotto.csv",
     "totalDraws": 2534,
     "firstDraw": {
@@ -2018,7 +2018,21 @@
       ],
       "lines": 28,
       "cost": 162
-    }
+    },
+    "pool": [
+      1,
+      21,
+      11,
+      24,
+      2,
+      10,
+      29,
+      18,
+      3,
+      8,
+      22,
+      31
+    ]
   },
   "markov": {
     "lastNumbers": [

@@ -477,6 +477,7 @@ def build():
     systematic = {
         "s7": {"numbers": sorted(ensemble_rank[:7]), "lines": 7, "cost": round(7 * 5.8)},
         "s8": {"numbers": sorted(ensemble_rank[:8]), "lines": 28, "cost": round(28 * 5.8)},
+        "pool": ensemble_rank[:12],  # 12 המספרים המובילים — למערכת גלגול בהיקף משתנה
     }
 
     # ---------- הרכבת הפלט ----------
