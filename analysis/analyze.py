@@ -126,7 +126,8 @@ def parse_csv():
     transition_dt = old_era["dt"].max() if len(old_era) else None
 
     # שמירת העידן המודרני בלבד
-    modern_mask = (df["maxNum"] <= MAIN_MAX)
+    # תחילת הפורמט המודרני היציב (6/37 + מספר חזק 1–7): 28/02/2009
+    modern_mask = (df["maxNum"] <= MAIN_MAX) & (df["dt"] >= pd.Timestamp("2009-02-28"))
     if transition_dt is not None:
         modern_mask &= df["dt"] > transition_dt
     anomalies["preModern"] = int((~modern_mask).sum())

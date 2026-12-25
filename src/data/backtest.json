@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:31:42.156Z",
+  "generatedAt": "2026-12-25T21:44:15.351Z",
   "window": 20,
   "perDraw": [
     {
@@ -13,8 +13,8 @@
         29,
         33
       ],
-      "bestHit": 2,
-      "bestStrategy": "איזון מלא",
+      "bestHit": 3,
+      "bestStrategy": "באיחור",
       "unionHit": 4
     },
     {
@@ -28,9 +28,9 @@
         22,
         35
       ],
-      "bestHit": 2,
-      "bestStrategy": "איזון מלא",
-      "unionHit": 4
+      "bestHit": 1,
+      "bestStrategy": "צמדים",
+      "unionHit": 2
     },
     {
       "id": 3980,
@@ -58,9 +58,9 @@
         28,
         35
       ],
-      "bestHit": 2,
-      "bestStrategy": "איזון מלא",
-      "unionHit": 4
+      "bestHit": 3,
+      "bestStrategy": "פיזור",
+      "unionHit": 5
     },
     {
       "id": 3982,
@@ -73,9 +73,9 @@
         35,
         36
       ],
-      "bestHit": 2,
+      "bestHit": 1,
       "bestStrategy": "איזון מלא",
-      "unionHit": 3
+      "unionHit": 2
     },
     {
       "id": 3983,
@@ -89,8 +89,8 @@
         37
       ],
       "bestHit": 2,
-      "bestStrategy": "באיחור",
-      "unionHit": 4
+      "bestStrategy": "מרקוב",
+      "unionHit": 3
     },
     {
       "id": 3984,
@@ -103,7 +103,7 @@
         31,
         37
       ],
-      "bestHit": 3,
+      "bestHit": 2,
       "bestStrategy": "חמים",
       "unionHit": 5
     },
@@ -118,8 +118,8 @@
         12,
         20
       ],
-      "bestHit": 2,
-      "bestStrategy": "צמדים",
+      "bestHit": 3,
+      "bestStrategy": "מרקוב",
       "unionHit": 4
     },
     {
@@ -134,8 +134,8 @@
         37
       ],
       "bestHit": 2,
-      "bestStrategy": "באיחור",
-      "unionHit": 2
+      "bestStrategy": "איזון מלא",
+      "unionHit": 4
     },
     {
       "id": 3987,
@@ -148,8 +148,8 @@
         36,
         37
       ],
-      "bestHit": 2,
-      "bestStrategy": "פיזור",
+      "bestHit": 1,
+      "bestStrategy": "באיחור",
       "unionHit": 3
     },
     {
@@ -163,9 +163,9 @@
         18,
         35
       ],
-      "bestHit": 2,
-      "bestStrategy": "צמדים",
-      "unionHit": 4
+      "bestHit": 3,
+      "bestStrategy": "פיזור",
+      "unionHit": 5
     },
     {
       "id": 3989,
@@ -178,8 +178,8 @@
         29,
         37
       ],
-      "bestHit": 3,
-      "bestStrategy": "צמדים",
+      "bestHit": 2,
+      "bestStrategy": "איזון מלא",
       "unionHit": 5
     },
     {
@@ -195,7 +195,7 @@
       ],
       "bestHit": 1,
       "bestStrategy": "באיחור",
-      "unionHit": 1
+      "unionHit": 2
     },
     {
       "id": 3991,
@@ -208,9 +208,9 @@
         18,
         29
       ],
-      "bestHit": 2,
-      "bestStrategy": "חמים",
-      "unionHit": 4
+      "bestHit": 1,
+      "bestStrategy": "איזון מלא",
+      "unionHit": 2
     },
     {
       "id": 3992,
@@ -223,7 +223,7 @@
         23,
         30
       ],
-      "bestHit": 2,
+      "bestHit": 1,
       "bestStrategy": "איזון מלא",
       "unionHit": 2
     },
@@ -238,8 +238,8 @@
         36,
         37
       ],
-      "bestHit": 2,
-      "bestStrategy": "באיחור",
+      "bestHit": 3,
+      "bestStrategy": "מרקוב",
       "unionHit": 4
     },
     {
@@ -254,7 +254,7 @@
         37
       ],
       "bestHit": 2,
-      "bestStrategy": "באיחור",
+      "bestStrategy": "איזון מלא",
       "unionHit": 4
     },
     {
@@ -269,8 +269,8 @@
         37
       ],
       "bestHit": 1,
-      "bestStrategy": "חמים",
-      "unionHit": 2
+      "bestStrategy": "איזון מלא",
+      "unionHit": 3
     },
     {
       "id": 3996,
@@ -283,9 +283,9 @@
         28,
         35
       ],
-      "bestHit": 2,
+      "bestHit": 3,
       "bestStrategy": "באיחור",
-      "unionHit": 4
+      "unionHit": 5
     },
     {
       "id": 3997,
@@ -299,22 +299,22 @@
         35
       ],
       "bestHit": 2,
-      "bestStrategy": "איזון מלא",
-      "unionHit": 4
+      "bestStrategy": "מרקוב",
+      "unionHit": 5
     }
   ],
   "summary": {
-    "avgBest": 2,
-    "best3plus": 2,
+    "avgBest": 1.95,
+    "best3plus": 6,
     "maxEver": 3,
     "chancePerTicket": 0.972972972972973,
     "perStrategyAvg": {
-      "איזון מלא": 1.05,
-      "חמים": 1.1,
+      "איזון מלא": 0.85,
+      "חמים": 0.7,
       "באיחור": 0.95,
-      "מרקוב": 0.7,
-      "צמדים": 1.1,
-      "פיזור": 1
+      "מרקוב": 1.05,
+      "צמדים": 1,
+      "פיזור": 1.15
     }
   }
 }

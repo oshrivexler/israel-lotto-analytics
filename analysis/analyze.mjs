@@ -18,6 +18,8 @@ const CSV_PATH = process.env.LOTTO_CSV || path.join(ROOT, 'data', 'lotto.csv');
 const OUT_PATH = path.join(ROOT, 'src', 'data', 'stats.json');
 
 const MAIN_MIN = 1, MAIN_MAX = 37, PICK = 6;
+// תחילת הפורמט המודרני היציב (6/37 + מספר חזק 1–7): 28/02/2009. מנתחים מכאן ואילך בלבד.
+const MODERN_START = Date.UTC(2009, 1, 28);
 const STRONG_MIN = 1, STRONG_MAX = 7;
 
 // ---------- כלי עזר ----------
@@ -85,7 +87,7 @@ function parseCsv() {
   const seenIds = new Set();
   const rows = [];
   for (const r of parsed) {
-    if (r.dt <= transitionDate || r.maxNum > MAIN_MAX) { anomalies.preModern++; continue; }
+    if (r.dt <= transitionDate || r.maxNum > MAIN_MAX || r.dt.getTime() < MODERN_START) { anomalies.preModern++; continue; }
     if (seenIds.has(r.id)) { anomalies.dupDraw++; continue; }
     seenIds.add(r.id);
 
