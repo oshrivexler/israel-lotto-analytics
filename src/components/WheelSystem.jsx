@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Layers, Info, Copy, Check, ShieldCheck, ChevronDown, Pencil } from 'lucide-react';
-import { Panel, pad2 } from '../lib/ui.jsx';
+import { Panel, pad2, Ball } from '../lib/ui.jsx';
 import { fullWheel, abbreviatedWheel, nCr, fullWheelGuarantees, LINE_PRICE } from '../lib/wheel.js';
 
 const MAIN_MAX = 37, PICK = 6;
@@ -60,7 +60,7 @@ export default function WheelSystem({ systematic }) {
         <div className="flex flex-wrap gap-1.5">
           {[7, 8, 9, 10, 11, 12].map((n) => (
             <button key={n} onClick={() => setK(n)}
-              className={`tnum h-9 w-12 rounded-lg border text-[14px] font-bold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${k === n ? 'border-accent bg-accent text-white' : 'border-line bg-base text-muted hover:border-accent/50'}`}>
+              className={`tnum h-9 w-12 rounded-lg border text-[14px] font-bold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${k === n ? 'border-accent bg-accent text-[#0d1836]' : 'border-line bg-base text-muted hover:border-accent/50'}`}>
               {n}
             </button>
           ))}
@@ -85,9 +85,7 @@ export default function WheelSystem({ systematic }) {
           </>
         ) : (
           <div className="flex flex-wrap gap-1.5">
-            {numbers.map((n) => (
-              <span key={n} className="tnum grid h-9 w-9 place-items-center rounded-full text-[14px] font-bold" style={{ background: 'radial-gradient(circle at 35% 28%, #e23351, #a8123a)', color: '#fff' }}>{pad2(n)}</span>
-            ))}
+            {numbers.map((n) => <Ball key={n} n={n} size={36} variant="accent" />)}
           </div>
         )}
       </div>
@@ -95,8 +93,8 @@ export default function WheelSystem({ systematic }) {
       {/* סוג המערכת */}
       <div className="mb-3 flex items-center gap-2">
         <div className="flex rounded-lg border border-line bg-base p-0.5">
-          <button onClick={() => setMode('full')} className={`rounded-md px-3 py-1.5 text-[12px] font-bold transition-colors ${effMode === 'full' ? 'bg-accent text-white' : 'text-muted'}`}>מלאה</button>
-          <button onClick={() => setMode('abbrev')} disabled={!abbrevAllowed} className={`rounded-md px-3 py-1.5 text-[12px] font-bold transition-colors disabled:opacity-40 ${effMode === 'abbrev' ? 'bg-accent text-white' : 'text-muted'}`}>מקוצרת (זול יותר)</button>
+          <button onClick={() => setMode('full')} className={`rounded-md px-3 py-1.5 text-[12px] font-bold transition-colors ${effMode === 'full' ? 'bg-accent text-[#0d1836]' : 'text-muted'}`}>מלאה</button>
+          <button onClick={() => setMode('abbrev')} disabled={!abbrevAllowed} className={`rounded-md px-3 py-1.5 text-[12px] font-bold transition-colors disabled:opacity-40 ${effMode === 'abbrev' ? 'bg-accent text-[#0d1836]' : 'text-muted'}`}>מקוצרת (זול יותר)</button>
         </div>
         {effMode === 'abbrev' && (
           <div className="flex items-center gap-1 text-[12px] text-muted">
@@ -118,7 +116,7 @@ export default function WheelSystem({ systematic }) {
             <p className="tnum text-[13px] text-muted">עלות מוערכת <b className="text-ink">{cost.toLocaleString('he-IL')} ₪</b> (לפי ~{LINE_PRICE}₪ לטור)</p>
           </div>
           {result.count <= 120 && (
-            <button onClick={copyAll} className="flex items-center gap-1.5 rounded-lg border border-accent/40 px-3 py-2 text-[13px] font-bold text-accent transition-colors hover:bg-accent hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <button onClick={copyAll} className="flex items-center gap-1.5 rounded-lg border border-accent/40 px-3 py-2 text-[13px] font-bold text-accent transition-colors hover:bg-accent hover:text-[#0d1836] focus:outline-none focus-visible:ring-2 focus-visible:ring-accent">
               {copied ? <Check size={14} /> : <Copy size={14} />} העתק טורים
             </button>
           )}

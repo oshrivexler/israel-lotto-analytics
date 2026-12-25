@@ -23,7 +23,7 @@ export default function Explainer({ see, conclude, recommend }) {
           <div key={r.key} className="flex items-start gap-2.5 px-3 py-2.5">
             <span
               className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-md"
-              style={{ background: `color-mix(in srgb, ${r.color} 12%, #fff)`, color: r.color }}
+              style={{ background: `color-mix(in srgb, ${r.color} 12%, var(--color-panel-2))`, color: r.color }}
             >
               <r.Icon size={13} strokeWidth={2.3} />
             </span>

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { ShieldAlert, Info, ChevronDown, BookOpen, BarChart3 } from 'lucide-react';
 import stats from './data/stats.json';
 import backtest from './data/backtest.json';
-import { Kpi } from './lib/ui.jsx';
+import { Kpi, BallDefs } from './lib/ui.jsx';
 import Header from './components/Header.jsx';
 import IntroBanner from './components/IntroBanner.jsx';
 import NextDraw from './components/NextDraw.jsx';
@@ -29,7 +29,8 @@ export default function App() {
 
   return (
     <div className="min-h-screen overflow-x-hidden text-ink">
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:right-3 focus:top-3 focus:z-[200] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-white">
+      <BallDefs />
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:right-3 focus:top-3 focus:z-[200] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-[#0d1836]">
         דלג לתוכן הראשי
       </a>
       <Header meta={meta} />
@@ -116,7 +117,7 @@ export default function App() {
       <button
         onClick={() => setGlossaryOpen(true)}
         style={{ bottom: 'calc(1.25rem + env(safe-area-inset-bottom, 0px))', insetInlineStart: 'calc(1.25rem + env(safe-area-inset-left, 0px))' }}
-        className="fixed z-50 flex items-center gap-2 rounded-full border border-accent/40 bg-panel card-shadow px-4 py-3 text-[13px] font-bold text-accent transition-all hover:bg-accent hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+        className="fixed z-50 flex items-center gap-2 rounded-full border border-accent/40 bg-panel card-shadow px-4 py-3 text-[13px] font-bold text-accent transition-all hover:bg-accent hover:text-[#0d1836] focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
         aria-label="פתח מילון מונחים"
       >
         <BookOpen size={16} strokeWidth={2.3} />

@@ -113,7 +113,7 @@ export default function PredictionsHero({ tickets, sweet, onRegen }) {
         </div>
         <button
           onClick={onRegen}
-          className="group flex items-center gap-2 rounded-xl border border-accent/50 bg-accent/10 px-4 py-2.5 text-sm font-bold text-accent transition-all hover:bg-accent hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-base"
+          className="group flex items-center gap-2 rounded-xl border border-accent/50 bg-accent/10 px-4 py-2.5 text-sm font-bold text-accent transition-all hover:bg-accent hover:text-[#0d1836] focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-base"
         >
           <RefreshCw size={15} className="transition-transform group-hover:rotate-180" />
           הצג שוב

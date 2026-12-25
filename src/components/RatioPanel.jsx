@@ -22,7 +22,7 @@ export default function RatioPanel({ evenOdd, consecutive }) {
                   className="flex h-full items-center justify-end rounded-md px-2 transition-all duration-700"
                   style={{
                     width: `${(d.pct / maxPct) * 100}%`,
-                    background: hot ? 'linear-gradient(90deg, #f2c43b, #cc9114)' : '#e7ddc9',
+                    background: hot ? 'linear-gradient(90deg, #ffd968, #e3a119)' : '#2c3f70',
                   }}
                 >
                   <span className="tnum text-[10px] font-bold" style={{ color: hot ? '#3a2a00' : 'var(--color-muted)' }}>

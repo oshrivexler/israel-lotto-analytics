@@ -39,7 +39,7 @@ export default function ModelsLegend({ tickets }) {
           <div className="mb-5 grid gap-2 sm:grid-cols-2">
             {SIGNALS.map((s) => (
               <div key={s.name} className="flex items-start gap-2.5 rounded-lg border border-line-soft bg-panel-2 p-3">
-                <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-md" style={{ background: `color-mix(in srgb, ${s.color} 12%, #fff)`, color: s.color }}>
+                <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-md" style={{ background: `color-mix(in srgb, ${s.color} 12%, var(--color-panel-2))`, color: s.color }}>
                   <s.Icon size={14} strokeWidth={2.3} />
                 </span>
                 <p className="text-[12.5px] leading-relaxed">

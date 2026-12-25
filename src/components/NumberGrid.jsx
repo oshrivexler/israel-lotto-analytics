@@ -10,7 +10,7 @@ export default function NumberGrid({ numberTable }) {
   const heat = (c) => {
     const t = (c - min) / (max - min || 1); // 0..1
     // ממיפוי בהיר -> חם (אדום)
-    return `color-mix(in srgb, var(--color-hot) ${Math.round(t * 78 + 5)}%, #ffffff)`;
+    return `color-mix(in srgb, var(--color-hot) ${Math.round(t * 78 + 5)}%, var(--color-panel-2))`;
   };
 
   const active = sel != null ? numberTable.find((d) => d.n === sel) : null;

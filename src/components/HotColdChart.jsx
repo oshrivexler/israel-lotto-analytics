@@ -29,7 +29,7 @@ export default function HotColdChart({ frequency }) {
   const colorFor = (b) => {
     if (hotTop.has(b.n)) return 'var(--color-hot)';
     if (coldTop.has(b.n)) return 'var(--color-cold)';
-    return '#d6ccb8';
+    return '#37497e';
   };
 
   return (

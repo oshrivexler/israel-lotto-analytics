@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link2 } from 'lucide-react';
-import { Panel, pad2 } from '../lib/ui.jsx';
+import { Panel, pad2, Ball } from '../lib/ui.jsx';
 import Explainer from './Explainer.jsx';
 
 /** צמדים חזקים — זוגות מספרים שמופיעים יחד הכי הרבה בהיסטוריה. */
@@ -23,9 +23,9 @@ export default function StrongPairs({ coOccurrence }) {
             style={{ animationDelay: `${i * 50}ms` }}
           >
             <div className="flex items-center gap-1.5">
-              <span className="tnum grid h-10 w-10 place-items-center rounded-full text-[15px] font-bold" style={{ background: 'color-mix(in srgb, var(--color-accent) 12%, #fff)', color: 'var(--color-accent)', boxShadow: 'inset 0 0 0 1.5px color-mix(in srgb, var(--color-accent) 40%, transparent)' }}>{pad2(p.a)}</span>
+              <Ball n={p.a} size={38} variant="accent" />
               <Link2 size={13} className="text-faint" />
-              <span className="tnum grid h-10 w-10 place-items-center rounded-full text-[15px] font-bold" style={{ background: 'color-mix(in srgb, var(--color-accent) 12%, #fff)', color: 'var(--color-accent)', boxShadow: 'inset 0 0 0 1.5px color-mix(in srgb, var(--color-accent) 40%, transparent)' }}>{pad2(p.b)}</span>
+              <Ball n={p.b} size={38} variant="accent" />
             </div>
             <div className="min-w-0 flex-1">
               <div className="h-1.5 overflow-hidden rounded-full bg-base">

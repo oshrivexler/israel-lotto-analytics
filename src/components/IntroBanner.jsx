@@ -16,7 +16,7 @@ export default function IntroBanner({ totalDraws, years }) {
           </p>
         </div>
         <div className="flex items-start gap-2.5 sm:border-r sm:border-line sm:pr-3">
-          <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-lg" style={{ background: 'color-mix(in srgb, var(--color-gold) 14%, #fff)', color: 'var(--color-gold)' }}>
+          <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-lg" style={{ background: 'color-mix(in srgb, var(--color-gold) 14%, var(--color-panel-2))', color: 'var(--color-gold)' }}>
             <Scale size={15} strokeWidth={2.4} />
           </span>
           <p className="text-[13px] leading-relaxed text-muted">
