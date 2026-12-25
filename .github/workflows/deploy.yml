@@ -45,12 +45,13 @@ jobs:
         run: |
           echo "changed=false" >> "$GITHUB_OUTPUT"
           node analysis/analyze.mjs
-          if git diff --quiet -- data/lotto.csv src/data/stats.json src/data/draws.json; then
+          node analysis/backtest.mjs
+          if git diff --quiet -- data/lotto.csv src/data/stats.json src/data/draws.json src/data/backtest.json; then
             echo "אין הגרלה חדשה — הנתונים כבר עדכניים."
           else
             git config user.name "lotto-data-bot"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add data/lotto.csv src/data/stats.json src/data/draws.json
+            git add data/lotto.csv src/data/stats.json src/data/draws.json src/data/backtest.json
             git commit -m "chore: עדכון תוצאות לוטו מאתר מפעל הפיס"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"

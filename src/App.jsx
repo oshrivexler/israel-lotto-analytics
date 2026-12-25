@@ -1,12 +1,14 @@
 import React, { useState } from 'react';
 import { ShieldAlert, Info, ChevronDown, BookOpen, BarChart3 } from 'lucide-react';
 import stats from './data/stats.json';
+import backtest from './data/backtest.json';
 import { Kpi } from './lib/ui.jsx';
 import Header from './components/Header.jsx';
 import IntroBanner from './components/IntroBanner.jsx';
 import NextDraw from './components/NextDraw.jsx';
 import PredictionsHero from './components/PredictionsHero.jsx';
 import ModelsLegend from './components/ModelsLegend.jsx';
+import ModelPerformance from './components/ModelPerformance.jsx';
 import StrongPairs from './components/StrongPairs.jsx';
 import SystematicLotto from './components/SystematicLotto.jsx';
 import HotColdChart from './components/HotColdChart.jsx';
@@ -43,6 +45,9 @@ export default function App() {
 
         {/* מקרא המודלים (מתקפל) */}
         <ModelsLegend tickets={tickets} />
+
+        {/* בחינת ביצועים שקופה — בק-טסט */}
+        <ModelPerformance backtest={backtest} />
 
         {/* ========== מעניין: צמדים חזקים + לוטו שיטתי ========== */}
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">

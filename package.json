@@ -7,9 +7,9 @@
   "scripts": {
     "analyze": "python analysis/analyze.py",
     "analyze:node": "node analysis/analyze.mjs",
-    "update": "node analysis/fetch.mjs && node analysis/analyze.mjs",
+    "update": "node analysis/fetch.mjs && node analysis/analyze.mjs && node analysis/backtest.mjs",
     "dev": "vite",
-    "build": "node analysis/analyze.mjs && vite build",
+    "build": "node analysis/analyze.mjs && node analysis/backtest.mjs && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
