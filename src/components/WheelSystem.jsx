@@ -166,7 +166,7 @@ export default function WheelSystem({ systematic }) {
       </div>
 
       <p className="mt-3 flex items-start gap-1.5 text-[11px] leading-relaxed text-faint">
-        <span className="mt-0.5">ℹ️</span>
+        <Info size={13} className="mt-0.5 shrink-0" />
         גלגול מגדיל כיסוי ועלות — אך לא את ההסתברות של כל מספר בודד. עדיין צריך שהזוכים יפלו בין המספרים שבחרת. שחקו באחריות.
       </p>
     </Panel>

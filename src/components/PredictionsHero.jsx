@@ -102,12 +102,9 @@ export default function PredictionsHero({ tickets, sweet, onRegen }) {
       <div className="pointer-events-none absolute -left-20 -top-24 h-64 w-64 rounded-full bg-accent/10 blur-3xl" />
       <div className="relative flex flex-wrap items-end justify-between gap-3 pb-5">
         <div>
-          <div className="mb-1.5 flex items-center gap-2">
-            <Sparkles size={16} className="text-accent" />
-            <span className="text-[12px] font-semibold uppercase tracking-wider text-accent">תיק תחזיות · ההגרלה הקרובה</span>
-          </div>
-          <h2 className="text-2xl font-black tracking-tight sm:text-3xl">
-            {tickets.length} צירופים <span className="text-accent text-glow">מומלצים</span>
+          <h2 className="flex items-center gap-2.5 text-2xl font-black tracking-tight sm:text-3xl">
+            <Sparkles size={24} className="shrink-0 text-accent" strokeWidth={2.2} />
+            <span>{tickets.length} צירופים <span className="text-accent">מומלצים</span> להגרלה הקרובה</span>
           </h2>
           <p className="mt-1 max-w-2xl text-[13px] leading-relaxed text-muted">
             {tickets.length} שיטות שונות לבחירת צירוף לפי הדפוסים ההיסטוריים — כל צירוף מנותח בכרטיס שלו.
